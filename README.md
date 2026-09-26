@@ -1,20 +1,19 @@
-# Quiz-app-JS
+# JavaScript Quiz App
 
-This website is based on online test taking system like NTS.
+A browser-based quiz application built with **HTML, CSS, and JavaScript**.
 
-### Developed With:
+## Features
+- 50-question quiz experience
+- 5 questions displayed per page
+- Dynamic question flow
+- Automatic result generation
+- Responsive interface
 
-* HTML.
-* CSS.
-* JS.
+## Tech Stack
+HTML5 · CSS3 · JavaScript
 
-### Silent Features:
+## Run Locally
+Open `index.html` in a browser or serve the project with any static web server.
 
-* Result of test taken is generated.
-* Unique and dynamic design.
-* Contains 50 questions.
-* Contains 5 questions per page.
-
-### Project Preview:
-
-[Quiz App](https://alitahir4024.github.io/Quiz-app-JS/)
+## Author
+**Sunny Saurabh** · [GitHub](https://github.com/ssunnysaurabh)
